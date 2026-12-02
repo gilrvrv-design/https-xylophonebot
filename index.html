@@ -118,6 +118,8 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.3rem); font-weight: 800; font-stretch: 80
 h3.sub { margin: 0; font: 800 1.15rem/1.2 var(--font-display); font-stretch: 85%; }
 p { margin: 0; max-width: 62ch; }
 .lede { font-size: 1.15rem; color: var(--muted); }
+.lede a { color: var(--signal); font-weight: 500; text-underline-offset: 3px; }
+.lede a:hover { color: var(--ink); }
 
 .hero, .section { display: grid; gap: 28px; }
 .hero-head, .section-head { display: grid; gap: 12px; }
@@ -654,6 +656,7 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
     <div class="section-head">
       <div class="eyebrow">Progress</div>
       <h2>Where the build stands</h2>
+      <p class="lede">Want to see it working before the hardware is done? <a href="https://duet-p8mykg.fly.dev/" target="_blank" rel="noopener">Try the emulator</a> and follow along as it grows.</p>
     </div>
     <ul class="tracker">
       <li>
