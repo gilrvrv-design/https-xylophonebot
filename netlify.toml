@@ -1,0 +1,16 @@
+# Netlify deploy settings. Plain static site: no build step,
+# publish the repository root as-is.
+[build]
+  publish = "."
+  command = ""
+
+# Cache images and video for a day.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
