@@ -429,7 +429,7 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
     <div class="hero-head">
       <div class="eyebrow">Working title · human and robot duet · in progress</div>
       <h1>Duet</h1>
-      <p class="lede">Pick a song and Claude writes it as a duet. A robot plays one part on eight tuned glass bottles while lights guide you through the other, and Duet listens, keeps pace with you and picks your next lesson.</p>
+      <p class="lede">Pick a song and Claude writes it as a duet. A robot plays one part on eight tuned glass bottles while KeyGlow lights guide you through the other, and Duet listens, keeps pace with you and picks your next lesson.</p>
     </div>
 
     <div class="machine" aria-label="Simulation: play a duet with the robot">
@@ -492,7 +492,7 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
       <li>
         <span class="n">02 · play</span>
         <h3>Follow the lights</h3>
-        <p>The robot plays its part on the bottles while lights show you which keys to press.</p>
+        <p>The robot plays its part on the bottles while KeyGlow lights the keys to press.</p>
       </li>
       <li>
         <span class="n">03 · listen</span>
@@ -569,7 +569,7 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
         <div><dt>Belt return</dt><dd>Idler pulley on a shaft held in split clamp blocks</dd></div>
         <div><dt>Striker</dt><dd>Push-pull solenoid <code>JF-1039B</code> on the carriage</dd></div>
         <div><dt>Homing</dt><dd>Inductive proximity sensor <code>LJ12A3</code> (12&nbsp;mm barrel)</dd></div>
-        <div><dt>Controller</dt><dd>ESP32, shared with the LED guide</dd></div>
+        <div><dt>Controller</dt><dd>ESP32, shared with KeyGlow</dd></div>
       </dl>
       <figure>
         <img src="img/solenoid.jpg" alt="The carriage plate with a blue-labelled solenoid mounted under a vertical striker rod, riding on two steel rails beside a white timing belt" loading="lazy" width="800" height="1067">
@@ -605,8 +605,8 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
   <section class="section" id="pianist">
     <div class="section-head">
       <div class="eyebrow">Player two · the pianist</div>
-      <h2>Lights that show the next key</h2>
-      <p class="lede">An LED strip runs along the piano just above the keys. When it's the pianist's turn, the light over the right key turns on, so a beginner can play without reading music. The videos show the guide, KeyGlow, on a real piano.</p>
+      <h2>KeyGlow: lights that show the next key</h2>
+      <p class="lede">KeyGlow is an LED strip that runs along the piano just above the keys. When it's the pianist's turn, the light over the right key turns on, so a beginner can play without reading music. The videos show it on a real piano.</p>
     </div>
 
     <div class="two">
@@ -688,7 +688,7 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
         <span class="desc">The code that drives the stepper and fires the solenoid. Until it's finished, the robot can't play a song.</span>
       </li>
       <li>
-        <span class="what">LED guide</span>
+        <span class="what">KeyGlow</span>
         <span class="chip wip">In progress</span>
         <span class="desc">The lights already guide a pianist on a real piano: <a href="#pianist">see the videos</a>.</span>
       </li>
