@@ -566,13 +566,10 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
         <div><dt>Frame</dt><dd>Aluminum extrusion base on a plywood bench, with an aluminum-tube gantry above</dd></div>
         <div><dt>Guides</dt><dd>Two parallel ground-steel rods with linear bearings</dd></div>
         <div><dt>Drive</dt><dd>NEMA 17 stepper motor and a toothed timing belt</dd></div>
-        <div><dt>Motor driver</dt><dd>Stepper driver <code>TMC2209</code></dd></div>
         <div><dt>Belt return</dt><dd>Idler pulley on a shaft held in split clamp blocks</dd></div>
         <div><dt>Striker</dt><dd>Push-pull solenoid <code>JF-1039B</code> on the carriage</dd></div>
-        <div><dt>Solenoid switch</dt><dd>Adafruit MOSFET driver board, so the ESP32 can fire the solenoid</dd></div>
         <div><dt>Homing</dt><dd>Inductive proximity sensor <code>LJ12A3</code> (12&nbsp;mm barrel)</dd></div>
-        <div><dt>Controller</dt><dd>ESP32 dev board (<code>ESP32-WROOM-32E</code>) on a screw-free terminal shield, shared with KeyGlow</dd></div>
-        <div><dt>Power</dt><dd>12&nbsp;V 1&nbsp;A regulated power adapter</dd></div>
+        <div><dt>Controller</dt><dd>ESP32, shared with KeyGlow, with a stepper motor driver and a MOSFET that fires the solenoid</dd></div>
       </dl>
       <figure>
         <img src="img/solenoid.jpg" alt="The carriage plate with a blue-labelled solenoid mounted under a vertical striker rod, riding on two steel rails beside a white timing belt" loading="lazy" width="800" height="1067">
