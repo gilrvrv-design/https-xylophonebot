@@ -309,6 +309,7 @@ figcaption { font: 400 0.8rem/1.4 var(--font-mono); color: var(--muted); }
 figure img { width: 100%; max-width: 100%; height: auto; display: block; border-radius: 4px; background: var(--rule); }
 .sketch { padding: 12px; overflow-x: auto; }
 .sketch svg { display: block; width: 100%; height: auto; min-width: 300px; }
+.sketch img { display: block; width: 100%; height: auto; min-width: 300px; }
 .sk-line { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
 .sk-fill { fill: var(--ink); stroke: var(--ink); stroke-width: 1.5; }
 .sk-key { fill: var(--panel); stroke: var(--ink); stroke-width: 1.5; }
@@ -316,7 +317,6 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
 .sk-dim { fill: none; stroke: var(--signal); stroke-width: 1.2; }
 .sk-led { fill: var(--signal); }
 .sk-beam { fill: var(--signal); fill-opacity: 0.14; stroke: var(--signal); stroke-width: 1; stroke-dasharray: 4 3; }
-.sk-arrow { fill: none; stroke: var(--ink); stroke-width: 1.5; marker-end: url(#arrow); }
 .sk-text { fill: var(--muted); font: 400 11px var(--font-mono); }
 .sk-text-dim { fill: var(--signal); font: 500 11px var(--font-mono); }
 .sk-title { fill: var(--ink); font: 600 13px var(--font-body); }
@@ -496,47 +496,11 @@ figure img { width: 100%; max-width: 100%; height: auto; display: block; border-
     <div class="two">
       <figure class="wide">
         <div class="sketch">
-          <svg viewBox="0 0 720 310" role="img" aria-label="Software diagram: the prompt goes to an LLM, which writes a two-part MIDI file. One MIDI parser reads it and sends the robot part to the robot control module and the piano part to the LED guide module.">
-            <defs>
-              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill: var(--ink)"/></marker>
-            </defs>
-            <rect class="sk-line sk-box-hi" x="20" y="24" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="90" y="49" text-anchor="middle">Prompt</text>
-            <text class="sk-text" x="90" y="67" text-anchor="middle">“Write us a duet…”</text>
-
-            <rect class="sk-line" x="290" y="24" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="360" y="49" text-anchor="middle">LLM</text>
-            <text class="sk-text" x="360" y="67" text-anchor="middle">composes both parts</text>
-
-            <rect class="sk-line" x="560" y="24" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="630" y="49" text-anchor="middle">MIDI file</text>
-            <text class="sk-text" x="630" y="67" text-anchor="middle">robot + piano parts</text>
-
-            <rect class="sk-line" x="290" y="130" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="360" y="155" text-anchor="middle">MIDI parser</text>
-            <text class="sk-text" x="360" y="173" text-anchor="middle">one for both</text>
-
-            <rect class="sk-line" x="150" y="238" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="220" y="263" text-anchor="middle">Robot control</text>
-            <text class="sk-text" x="220" y="281" text-anchor="middle">carriage + striker</text>
-
-            <rect class="sk-line" x="430" y="238" width="140" height="58" rx="4"/>
-            <text class="sk-title" x="500" y="263" text-anchor="middle">LED guide</text>
-            <text class="sk-text" x="500" y="281" text-anchor="middle">lights the next key</text>
-
-            <path class="sk-arrow" d="M160 53 H286"/>
-            <text class="sk-text" x="223" y="44" text-anchor="middle">text</text>
-            <path class="sk-arrow" d="M430 53 H556"/>
-            <text class="sk-text" x="493" y="44" text-anchor="middle">writes</text>
-            <path class="sk-arrow" d="M630 82 V159 H434"/>
-            <text class="sk-text" x="638" y="122">read</text>
-            <path class="sk-arrow" d="M335 188 L230 234"/>
-            <text class="sk-text" x="268" y="210" text-anchor="end">robot part</text>
-            <path class="sk-arrow" d="M385 188 L490 234"/>
-            <text class="sk-text" x="452" y="210">piano part</text>
-          </svg>
+          <a href="https://duet-p8mykg.fly.dev/v1/architecture/system-architecture.svg" target="_blank" rel="noopener">
+            <img src="https://duet-p8mykg.fly.dev/v1/architecture/system-architecture.svg" width="1280" height="1066" loading="lazy" alt="The Duet system: the Hub's components, the rig's components and hardware, and the people and services around them">
+          </a>
         </div>
-        <figcaption>Fig. 1 — Software. Sensing which piano key was pressed is optional and not decided.</figcaption>
+        <figcaption>Fig. 1 — System architecture. Tap to open full size.</figcaption>
       </figure>
     </div>
 
